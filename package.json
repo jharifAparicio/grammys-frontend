@@ -1,0 +1,7 @@
+{
+    "name": "frontend-astro",
+    "version": "1.0.0",
+    "scripts": {
+        "dev": "astro dev --host"
+    }
+}
